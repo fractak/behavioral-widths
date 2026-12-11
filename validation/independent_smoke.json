@@ -1,0 +1,26 @@
+{
+  "scope": "Separate-code arithmetic replay of selected V70 raw records.\nNo frozen MNSD imports. Conditional on recorded support/logits/weights and\nstandard IEEE binary64 BLAS arithmetic; not independent model inference.\n",
+  "inventory_matches": 12,
+  "manifest": "234803649f9f9524a861d1e29c25d2e3373bf3ea754c383ca7e04d25fb10aa3b",
+  "contexts": {
+    "000": {
+      "facets": 17068,
+      "reference_states": 30,
+      "L0": 0.8651484631044966,
+      "arms": {
+        "recentered": {
+          "states": 1024,
+          "q_int": 469025137869,
+          "q_at_001_int": 151364097339,
+          "raw_lower": 0.0010726608551179303,
+          "upper5": true,
+          "zero_excluded": true,
+          "eps001_excluded": true,
+          "original_raw": 0.0010727761840181242,
+          "original_zero": true,
+          "original_eps001": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Obtaining file:///mnt/data/behavioral-widths
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: behavioral-widths
+  Building editable for behavioral-widths (pyproject.toml): started
+  Building editable for behavioral-widths (pyproject.toml): finished with status 'done'
+  Created wheel for behavioral-widths: filename=behavioral_widths-0.1.0-0.editable-py3-none-any.whl size=1757 sha256=54ac1340c6989ccc8aa5661586b41b53c9d2d27b4362f20c2b53344fb6cc0a42
+  Stored in directory: /tmp/pip-ephem-wheel-cache-gl7ze1nm/wheels/c8/93/84/915f864e555b0d3f21c475f5c088b7399459ee92df57e3958b
+Successfully built behavioral-widths
+Installing collected packages: behavioral-widths
+Successfully installed behavioral-widths-0.1.0

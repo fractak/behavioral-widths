@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "behavioral-widths"
+version = "0.1.0"
+description = "Finite behavioral sufficiency certificates and frozen paper reproduction workflow"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+
+[project.optional-dependencies]
+figures = ["matplotlib>=3.6"]
+conic = ["cvxpy", "clarabel"]
+hub = ["huggingface-hub"]
+
+[project.scripts]
+behavioral-widths = "behavioral_widths.cli:main"
+bw = "behavioral_widths.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+exclude = ["behavioral_widths._frozen*"]
+
+[tool.setuptools.package-data]
+behavioral_widths = ["_frozen/*.py"]

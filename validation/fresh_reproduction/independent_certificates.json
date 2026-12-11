@@ -1,0 +1,224 @@
+{
+  "scope": "Separate-code arithmetic replay of selected V70 raw records.\nNo frozen MNSD imports. Conditional on recorded support/logits/weights and\nstandard IEEE binary64 BLAS arithmetic; not independent model inference.\n",
+  "inventory_matches": 311,
+  "manifest": "de64c68c8fce1d885dcb9e22394a0c7995ee3c8e01bbf2934da92439ae20e6a4",
+  "contexts": {
+    "000": {
+      "facets": 17068,
+      "reference_states": 30,
+      "L0": 0.8651484631044966,
+      "arms": {
+        "sphere": {
+          "states": 1024,
+          "q_int": 439700168963,
+          "q_at_001_int": -90769289899,
+          "raw_lower": 0.0005798845397829036,
+          "upper5": true,
+          "zero_excluded": true,
+          "eps001_excluded": false,
+          "original_raw": 0.0005798932814755743,
+          "original_zero": true,
+          "original_eps001": false
+        },
+        "recentered": {
+          "states": 1024,
+          "q_int": 469025137869,
+          "q_at_001_int": 151364097339,
+          "raw_lower": 0.0010726608551179303,
+          "upper5": true,
+          "zero_excluded": true,
+          "eps001_excluded": true,
+          "original_raw": 0.0010727761840181242,
+          "original_zero": true,
+          "original_eps001": true
+        }
+      }
+    },
+    "001": {
+      "facets": 16736,
+      "reference_states": 30,
+      "L0": 0.8484817947091433,
+      "arms": {
+        "sphere": {
+          "states": 1024,
+          "q_int": 788941584793,
+          "q_at_001_int": -40301106528,
+          "raw_lower": 0.0007964894611314113,
+          "upper5": true,
+          "zero_excluded": true,
+          "eps001_excluded": false,
+          "original_raw": 0.0007964976186760384,
+          "original_zero": true,
+          "original_eps001": false
+        },
+        "recentered": {
+          "states": 1024,
+          "q_int": 820306653716,
+          "q_at_001_int": 398746586383,
+          "raw_lower": 0.0017009082695737083,
+          "upper5": true,
+          "zero_excluded": true,
+          "eps001_excluded": true,
+          "original_raw": 0.0017010253405309013,
+          "original_zero": true,
+          "original_eps001": true
+        }
+      }
+    },
+    "005": {
+      "facets": 16736,
+      "reference_states": 30,
+      "L0": 0.9131670490123593,
+      "arms": {
+        "sphere": {
+          "states": 1024,
+          "q_int": 411166322088,
+          "q_at_001_int": -330735139929,
+          "raw_lower": 0.0004866755245804094,
+          "upper5": true,
+          "zero_excluded": true,
+          "eps001_excluded": false,
+          "original_raw": 0.00048668537204470856,
+          "original_zero": true,
+          "original_eps001": false
+        },
+        "recentered": {
+          "states": 1024,
+          "q_int": 436093366226,
+          "q_at_001_int": 50973736290,
+          "raw_lower": 0.0010243526103237749,
+          "upper5": true,
+          "zero_excluded": true,
+          "eps001_excluded": true,
+          "original_raw": 0.001024472605934857,
+          "original_zero": true,
+          "original_eps001": true
+        }
+      }
+    },
+    "006": {
+      "facets": 16808,
+      "reference_states": 30,
+      "L0": 0.9875143129175286,
+      "arms": {
+        "sphere": {
+          "states": 1024,
+          "q_int": 339915080231,
+          "q_at_001_int": -288905980328,
+          "raw_lower": 0.0004100421007604771,
+          "upper5": true,
+          "zero_excluded": true,
+          "eps001_excluded": false,
+          "original_raw": 0.00041004996842486624,
+          "original_zero": true,
+          "original_eps001": false
+        },
+        "recentered": {
+          "states": 1024,
+          "q_int": 387899642932,
+          "q_at_001_int": 74425621700,
+          "raw_lower": 0.0009103183995904873,
+          "upper5": true,
+          "zero_excluded": true,
+          "eps001_excluded": true,
+          "original_raw": 0.000910519084624139,
+          "original_zero": true,
+          "original_eps001": true
+        }
+      }
+    },
+    "007": {
+      "facets": 16720,
+      "reference_states": 30,
+      "L0": 0.9759893960425969,
+      "arms": {
+        "sphere": {
+          "states": 1024,
+          "q_int": -43901897822,
+          "q_at_001_int": -664772044170,
+          "raw_lower": 0,
+          "upper5": true,
+          "zero_excluded": false,
+          "eps001_excluded": false,
+          "original_raw": 0.0,
+          "original_zero": false,
+          "original_eps001": false
+        },
+        "recentered": {
+          "states": 1024,
+          "q_int": -20460471963,
+          "q_at_001_int": -324151690729,
+          "raw_lower": 0,
+          "upper5": true,
+          "zero_excluded": false,
+          "eps001_excluded": false,
+          "original_raw": 0.0,
+          "original_zero": false,
+          "original_eps001": false
+        }
+      }
+    },
+    "013": {
+      "facets": 16784,
+      "reference_states": 30,
+      "L0": 0.9183023813947201,
+      "arms": {
+        "sphere": {
+          "states": 1024,
+          "q_int": 452546225958,
+          "q_at_001_int": -71480998422,
+          "raw_lower": 0.000635679423363667,
+          "upper5": true,
+          "zero_excluded": true,
+          "eps001_excluded": false,
+          "original_raw": 0.0006356893909283497,
+          "original_zero": true,
+          "original_eps001": false
+        },
+        "recentered": {
+          "states": 1024,
+          "q_int": 486029353230,
+          "q_at_001_int": 155104200162,
+          "raw_lower": 0.001101465752347405,
+          "upper5": true,
+          "zero_excluded": true,
+          "eps001_excluded": true,
+          "original_raw": 0.0011015513342557445,
+          "original_zero": true,
+          "original_eps001": true
+        }
+      }
+    },
+    "015": {
+      "facets": 16896,
+      "reference_states": 30,
+      "L0": 0.8376165622125389,
+      "arms": {
+        "sphere": {
+          "states": 1024,
+          "q_int": 693134674559,
+          "q_at_001_int": -511934409122,
+          "raw_lower": 0.0004443182800236105,
+          "upper5": true,
+          "zero_excluded": true,
+          "eps001_excluded": false,
+          "original_raw": 0.00044432277819668405,
+          "original_zero": true,
+          "original_eps001": false
+        },
+        "recentered": {
+          "states": 1024,
+          "q_int": 759274555593,
+          "q_at_001_int": 141285374703,
+          "raw_lower": 0.0010134363417997063,
+          "upper5": true,
+          "zero_excluded": true,
+          "eps001_excluded": true,
+          "original_raw": 0.0010135264669998939,
+          "original_zero": true,
+          "original_eps001": true
+        }
+      }
+    }
+  }
+}

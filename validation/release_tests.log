@@ -1,0 +1,33 @@
+test_checkpoints (test_core.Core.test_checkpoints) ... ok
+test_invalid_lambda (test_core.Core.test_invalid_lambda) ... ok
+test_negative (test_core.Core.test_negative) ... ok
+test_report (test_core.Core.test_report) ... ok
+test_scalar (test_core.Core.test_scalar) ... ok
+test_scalar_duplicate (test_core.Core.test_scalar_duplicate) ... ok
+test_scalar_irrational (test_core.Core.test_scalar_irrational) ... ok
+test_simplex (test_core.Core.test_simplex) ... ok
+test_single (test_core.Core.test_single) ... ok
+test_source (test_core.Core.test_source) ... ok
+test_tamper (test_core.Core.test_tamper) ... ok
+test_triangle (test_core.Core.test_triangle) ... ok
+test_vector_nonzero (test_core.Core.test_vector_nonzero) ... ok
+test_workspace (test_core.Core.test_workspace) ... ok
+test_bindings_match_original_code (test_portable.Portable.test_bindings_match_original_code) ... ok
+test_inventory_and_links (test_portable.Portable.test_inventory_and_links) ... ok
+test_manifest_relocation (test_portable.Portable.test_manifest_relocation) ... ok
+test_pipeline_fixture (test_portable.Portable.test_pipeline_fixture) ... ok
+test_workspace_overlap (test_portable.Portable.test_workspace_overlap) ... ok
+test_interruption_and_resume (test_portable.Scheduler.test_interruption_and_resume) ... START nested
+fixture stage nested
+COMPLETE nested
+START arithmetic
+fixture stage arithmetic
+START arithmetic
+fixture stage arithmetic
+COMPLETE arithmetic
+ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 20.950s
+
+OK

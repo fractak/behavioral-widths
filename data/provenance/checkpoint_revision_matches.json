@@ -1,0 +1,533 @@
+{
+  "scope": "remote snapshot content matches; does not establish historical download revision or rehash local weights",
+  "manifest_file_sha256": "7d498c8450fe61fb6d97e74eba5aaff4fa5c7964e37dfd0348b3409a39fc70a8",
+  "checkpoints": {
+    "model": {
+      "repository": "Qwen/Qwen3.5-9B-Base",
+      "matching_revisions": [
+        "68c46c4b3498877f3ef123c856ecfde50c39f404",
+        "2d021f1887f1fe402bf2c53ed69d7f0fc4709ec9",
+        "93767f57c8d17cab16076044ec7d16c4f730b713"
+      ],
+      "candidates": [
+        {
+          "revision": "68c46c4b3498877f3ef123c856ecfde50c39f404",
+          "all_match": true,
+          "files": {
+            "model.safetensors-00001-of-00004.safetensors": {
+              "status": "match",
+              "expected_sha256": "862bf7bba8a50145d19d0ae463931fae515284024736592a73a336bc4dfa54ee",
+              "remote_sha256": "862bf7bba8a50145d19d0ae463931fae515284024736592a73a336bc4dfa54ee",
+              "source": "published_lfs_sha256"
+            },
+            "model.safetensors-00002-of-00004.safetensors": {
+              "status": "match",
+              "expected_sha256": "bace8e115e11ca93c22f0352a60d2fb0c76ac6d7d1c2993c143b7ad2b6c8868c",
+              "remote_sha256": "bace8e115e11ca93c22f0352a60d2fb0c76ac6d7d1c2993c143b7ad2b6c8868c",
+              "source": "published_lfs_sha256"
+            },
+            "model.safetensors-00003-of-00004.safetensors": {
+              "status": "match",
+              "expected_sha256": "63a021ac0011cbfc66166e77103327a8b45dee95832e36551f6b4c3337448959",
+              "remote_sha256": "63a021ac0011cbfc66166e77103327a8b45dee95832e36551f6b4c3337448959",
+              "source": "published_lfs_sha256"
+            },
+            "model.safetensors-00004-of-00004.safetensors": {
+              "status": "match",
+              "expected_sha256": "1a643bbed669266917b5058b5d3f660c03233599249ff7d8fd083decfe662ae0",
+              "remote_sha256": "1a643bbed669266917b5058b5d3f660c03233599249ff7d8fd083decfe662ae0",
+              "source": "published_lfs_sha256"
+            },
+            "config.json": {
+              "status": "match",
+              "expected_sha256": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+              "remote_sha256": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+              "source": "downloaded_small_file_sha256"
+            },
+            "merges.txt": {
+              "status": "match",
+              "expected_sha256": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+              "remote_sha256": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+              "source": "downloaded_small_file_sha256"
+            },
+            "model.safetensors.index.json": {
+              "status": "match",
+              "expected_sha256": "026b9d9fe03f19fd065f2a2f56a332c67640878106c0ca6be2f60c655ed5a8c1",
+              "remote_sha256": "026b9d9fe03f19fd065f2a2f56a332c67640878106c0ca6be2f60c655ed5a8c1",
+              "source": "downloaded_small_file_sha256"
+            },
+            "tokenizer.json": {
+              "status": "match",
+              "expected_sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927",
+              "remote_sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927",
+              "source": "published_lfs_sha256"
+            },
+            "tokenizer_config.json": {
+              "status": "match",
+              "expected_sha256": "3891e840d7dc5fca0af33d3a25083a735e36fe06214e3f707024820cb6b9f89c",
+              "remote_sha256": "3891e840d7dc5fca0af33d3a25083a735e36fe06214e3f707024820cb6b9f89c",
+              "source": "downloaded_small_file_sha256"
+            },
+            "vocab.json": {
+              "status": "match",
+              "expected_sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003",
+              "remote_sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003",
+              "source": "downloaded_small_file_sha256"
+            }
+          }
+        },
+        {
+          "revision": "2d021f1887f1fe402bf2c53ed69d7f0fc4709ec9",
+          "all_match": true,
+          "files": {
+            "model.safetensors-00001-of-00004.safetensors": {
+              "status": "match",
+              "expected_sha256": "862bf7bba8a50145d19d0ae463931fae515284024736592a73a336bc4dfa54ee",
+              "remote_sha256": "862bf7bba8a50145d19d0ae463931fae515284024736592a73a336bc4dfa54ee",
+              "source": "published_lfs_sha256"
+            },
+            "model.safetensors-00002-of-00004.safetensors": {
+              "status": "match",
+              "expected_sha256": "bace8e115e11ca93c22f0352a60d2fb0c76ac6d7d1c2993c143b7ad2b6c8868c",
+              "remote_sha256": "bace8e115e11ca93c22f0352a60d2fb0c76ac6d7d1c2993c143b7ad2b6c8868c",
+              "source": "published_lfs_sha256"
+            },
+            "model.safetensors-00003-of-00004.safetensors": {
+              "status": "match",
+              "expected_sha256": "63a021ac0011cbfc66166e77103327a8b45dee95832e36551f6b4c3337448959",
+              "remote_sha256": "63a021ac0011cbfc66166e77103327a8b45dee95832e36551f6b4c3337448959",
+              "source": "published_lfs_sha256"
+            },
+            "model.safetensors-00004-of-00004.safetensors": {
+              "status": "match",
+              "expected_sha256": "1a643bbed669266917b5058b5d3f660c03233599249ff7d8fd083decfe662ae0",
+              "remote_sha256": "1a643bbed669266917b5058b5d3f660c03233599249ff7d8fd083decfe662ae0",
+              "source": "published_lfs_sha256"
+            },
+            "config.json": {
+              "status": "match",
+              "expected_sha256": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+              "remote_sha256": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+              "source": "downloaded_small_file_sha256"
+            },
+            "merges.txt": {
+              "status": "match",
+              "expected_sha256": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+              "remote_sha256": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+              "source": "downloaded_small_file_sha256"
+            },
+            "model.safetensors.index.json": {
+              "status": "match",
+              "expected_sha256": "026b9d9fe03f19fd065f2a2f56a332c67640878106c0ca6be2f60c655ed5a8c1",
+              "remote_sha256": "026b9d9fe03f19fd065f2a2f56a332c67640878106c0ca6be2f60c655ed5a8c1",
+              "source": "downloaded_small_file_sha256"
+            },
+            "tokenizer.json": {
+              "status": "match",
+              "expected_sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927",
+              "remote_sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927",
+              "source": "published_lfs_sha256"
+            },
+            "tokenizer_config.json": {
+              "status": "match",
+              "expected_sha256": "3891e840d7dc5fca0af33d3a25083a735e36fe06214e3f707024820cb6b9f89c",
+              "remote_sha256": "3891e840d7dc5fca0af33d3a25083a735e36fe06214e3f707024820cb6b9f89c",
+              "source": "downloaded_small_file_sha256"
+            },
+            "vocab.json": {
+              "status": "match",
+              "expected_sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003",
+              "remote_sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003",
+              "source": "downloaded_small_file_sha256"
+            }
+          }
+        },
+        {
+          "revision": "93767f57c8d17cab16076044ec7d16c4f730b713",
+          "all_match": true,
+          "files": {
+            "model.safetensors-00001-of-00004.safetensors": {
+              "status": "match",
+              "expected_sha256": "862bf7bba8a50145d19d0ae463931fae515284024736592a73a336bc4dfa54ee",
+              "remote_sha256": "862bf7bba8a50145d19d0ae463931fae515284024736592a73a336bc4dfa54ee",
+              "source": "published_lfs_sha256"
+            },
+            "model.safetensors-00002-of-00004.safetensors": {
+              "status": "match",
+              "expected_sha256": "bace8e115e11ca93c22f0352a60d2fb0c76ac6d7d1c2993c143b7ad2b6c8868c",
+              "remote_sha256": "bace8e115e11ca93c22f0352a60d2fb0c76ac6d7d1c2993c143b7ad2b6c8868c",
+              "source": "published_lfs_sha256"
+            },
+            "model.safetensors-00003-of-00004.safetensors": {
+              "status": "match",
+              "expected_sha256": "63a021ac0011cbfc66166e77103327a8b45dee95832e36551f6b4c3337448959",
+              "remote_sha256": "63a021ac0011cbfc66166e77103327a8b45dee95832e36551f6b4c3337448959",
+              "source": "published_lfs_sha256"
+            },
+            "model.safetensors-00004-of-00004.safetensors": {
+              "status": "match",
+              "expected_sha256": "1a643bbed669266917b5058b5d3f660c03233599249ff7d8fd083decfe662ae0",
+              "remote_sha256": "1a643bbed669266917b5058b5d3f660c03233599249ff7d8fd083decfe662ae0",
+              "source": "published_lfs_sha256"
+            },
+            "config.json": {
+              "status": "match",
+              "expected_sha256": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+              "remote_sha256": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+              "source": "downloaded_small_file_sha256"
+            },
+            "merges.txt": {
+              "status": "match",
+              "expected_sha256": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+              "remote_sha256": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+              "source": "downloaded_small_file_sha256"
+            },
+            "model.safetensors.index.json": {
+              "status": "match",
+              "expected_sha256": "026b9d9fe03f19fd065f2a2f56a332c67640878106c0ca6be2f60c655ed5a8c1",
+              "remote_sha256": "026b9d9fe03f19fd065f2a2f56a332c67640878106c0ca6be2f60c655ed5a8c1",
+              "source": "downloaded_small_file_sha256"
+            },
+            "tokenizer.json": {
+              "status": "match",
+              "expected_sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927",
+              "remote_sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927",
+              "source": "published_lfs_sha256"
+            },
+            "tokenizer_config.json": {
+              "status": "match",
+              "expected_sha256": "3891e840d7dc5fca0af33d3a25083a735e36fe06214e3f707024820cb6b9f89c",
+              "remote_sha256": "3891e840d7dc5fca0af33d3a25083a735e36fe06214e3f707024820cb6b9f89c",
+              "source": "downloaded_small_file_sha256"
+            },
+            "vocab.json": {
+              "status": "match",
+              "expected_sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003",
+              "remote_sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003",
+              "source": "downloaded_small_file_sha256"
+            }
+          }
+        },
+        {
+          "revision": "ff94370e37243e3346557aa52d7441e0d621ac60",
+          "all_match": false,
+          "files": {
+            "model.safetensors-00001-of-00004.safetensors": {
+              "status": "match",
+              "expected_sha256": "862bf7bba8a50145d19d0ae463931fae515284024736592a73a336bc4dfa54ee",
+              "remote_sha256": "862bf7bba8a50145d19d0ae463931fae515284024736592a73a336bc4dfa54ee",
+              "source": "published_lfs_sha256"
+            },
+            "model.safetensors-00002-of-00004.safetensors": {
+              "status": "match",
+              "expected_sha256": "bace8e115e11ca93c22f0352a60d2fb0c76ac6d7d1c2993c143b7ad2b6c8868c",
+              "remote_sha256": "bace8e115e11ca93c22f0352a60d2fb0c76ac6d7d1c2993c143b7ad2b6c8868c",
+              "source": "published_lfs_sha256"
+            },
+            "model.safetensors-00003-of-00004.safetensors": {
+              "status": "match",
+              "expected_sha256": "63a021ac0011cbfc66166e77103327a8b45dee95832e36551f6b4c3337448959",
+              "remote_sha256": "63a021ac0011cbfc66166e77103327a8b45dee95832e36551f6b4c3337448959",
+              "source": "published_lfs_sha256"
+            },
+            "model.safetensors-00004-of-00004.safetensors": {
+              "status": "match",
+              "expected_sha256": "1a643bbed669266917b5058b5d3f660c03233599249ff7d8fd083decfe662ae0",
+              "remote_sha256": "1a643bbed669266917b5058b5d3f660c03233599249ff7d8fd083decfe662ae0",
+              "source": "published_lfs_sha256"
+            },
+            "config.json": {
+              "status": "match",
+              "expected_sha256": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+              "remote_sha256": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+              "source": "downloaded_small_file_sha256"
+            },
+            "merges.txt": {
+              "status": "match",
+              "expected_sha256": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+              "remote_sha256": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+              "source": "downloaded_small_file_sha256"
+            },
+            "model.safetensors.index.json": {
+              "status": "match",
+              "expected_sha256": "026b9d9fe03f19fd065f2a2f56a332c67640878106c0ca6be2f60c655ed5a8c1",
+              "remote_sha256": "026b9d9fe03f19fd065f2a2f56a332c67640878106c0ca6be2f60c655ed5a8c1",
+              "source": "downloaded_small_file_sha256"
+            },
+            "tokenizer.json": {
+              "status": "match",
+              "expected_sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927",
+              "remote_sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927",
+              "source": "published_lfs_sha256"
+            },
+            "tokenizer_config.json": {
+              "status": "mismatch",
+              "expected_sha256": "3891e840d7dc5fca0af33d3a25083a735e36fe06214e3f707024820cb6b9f89c",
+              "remote_sha256": "5450c45dcdda8386a23b5d149873530d35e55005c74ec6bb6d2bf3cf58931812",
+              "source": "downloaded_small_file_sha256"
+            },
+            "vocab.json": {
+              "status": "match",
+              "expected_sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003",
+              "remote_sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003",
+              "source": "downloaded_small_file_sha256"
+            }
+          }
+        },
+        {
+          "revision": "ba8f8b52c5b9ace06d2194c92b87c33e2ef8d0c6",
+          "all_match": false,
+          "files": {
+            "model.safetensors-00001-of-00004.safetensors": {
+              "status": "match",
+              "expected_sha256": "862bf7bba8a50145d19d0ae463931fae515284024736592a73a336bc4dfa54ee",
+              "remote_sha256": "862bf7bba8a50145d19d0ae463931fae515284024736592a73a336bc4dfa54ee",
+              "source": "published_lfs_sha256"
+            },
+            "model.safetensors-00002-of-00004.safetensors": {
+              "status": "match",
+              "expected_sha256": "bace8e115e11ca93c22f0352a60d2fb0c76ac6d7d1c2993c143b7ad2b6c8868c",
+              "remote_sha256": "bace8e115e11ca93c22f0352a60d2fb0c76ac6d7d1c2993c143b7ad2b6c8868c",
+              "source": "published_lfs_sha256"
+            },
+            "model.safetensors-00003-of-00004.safetensors": {
+              "status": "match",
+              "expected_sha256": "63a021ac0011cbfc66166e77103327a8b45dee95832e36551f6b4c3337448959",
+              "remote_sha256": "63a021ac0011cbfc66166e77103327a8b45dee95832e36551f6b4c3337448959",
+              "source": "published_lfs_sha256"
+            },
+            "model.safetensors-00004-of-00004.safetensors": {
+              "status": "match",
+              "expected_sha256": "1a643bbed669266917b5058b5d3f660c03233599249ff7d8fd083decfe662ae0",
+              "remote_sha256": "1a643bbed669266917b5058b5d3f660c03233599249ff7d8fd083decfe662ae0",
+              "source": "published_lfs_sha256"
+            },
+            "config.json": {
+              "status": "match",
+              "expected_sha256": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+              "remote_sha256": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+              "source": "downloaded_small_file_sha256"
+            },
+            "merges.txt": {
+              "status": "match",
+              "expected_sha256": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+              "remote_sha256": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+              "source": "downloaded_small_file_sha256"
+            },
+            "model.safetensors.index.json": {
+              "status": "match",
+              "expected_sha256": "026b9d9fe03f19fd065f2a2f56a332c67640878106c0ca6be2f60c655ed5a8c1",
+              "remote_sha256": "026b9d9fe03f19fd065f2a2f56a332c67640878106c0ca6be2f60c655ed5a8c1",
+              "source": "downloaded_small_file_sha256"
+            },
+            "tokenizer.json": {
+              "status": "match",
+              "expected_sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927",
+              "remote_sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927",
+              "source": "published_lfs_sha256"
+            },
+            "tokenizer_config.json": {
+              "status": "mismatch",
+              "expected_sha256": "3891e840d7dc5fca0af33d3a25083a735e36fe06214e3f707024820cb6b9f89c",
+              "remote_sha256": "5450c45dcdda8386a23b5d149873530d35e55005c74ec6bb6d2bf3cf58931812",
+              "source": "downloaded_small_file_sha256"
+            },
+            "vocab.json": {
+              "status": "match",
+              "expected_sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003",
+              "remote_sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003",
+              "source": "downloaded_small_file_sha256"
+            }
+          }
+        },
+        {
+          "revision": "6db4f547c43a5e3eb2a3784a3241e472b5d41bdb",
+          "all_match": false,
+          "files": {
+            "model.safetensors-00001-of-00004.safetensors": {
+              "status": "match",
+              "expected_sha256": "862bf7bba8a50145d19d0ae463931fae515284024736592a73a336bc4dfa54ee",
+              "remote_sha256": "862bf7bba8a50145d19d0ae463931fae515284024736592a73a336bc4dfa54ee",
+              "source": "published_lfs_sha256"
+            },
+            "model.safetensors-00002-of-00004.safetensors": {
+              "status": "match",
+              "expected_sha256": "bace8e115e11ca93c22f0352a60d2fb0c76ac6d7d1c2993c143b7ad2b6c8868c",
+              "remote_sha256": "bace8e115e11ca93c22f0352a60d2fb0c76ac6d7d1c2993c143b7ad2b6c8868c",
+              "source": "published_lfs_sha256"
+            },
+            "model.safetensors-00003-of-00004.safetensors": {
+              "status": "match",
+              "expected_sha256": "63a021ac0011cbfc66166e77103327a8b45dee95832e36551f6b4c3337448959",
+              "remote_sha256": "63a021ac0011cbfc66166e77103327a8b45dee95832e36551f6b4c3337448959",
+              "source": "published_lfs_sha256"
+            },
+            "model.safetensors-00004-of-00004.safetensors": {
+              "status": "match",
+              "expected_sha256": "1a643bbed669266917b5058b5d3f660c03233599249ff7d8fd083decfe662ae0",
+              "remote_sha256": "1a643bbed669266917b5058b5d3f660c03233599249ff7d8fd083decfe662ae0",
+              "source": "published_lfs_sha256"
+            },
+            "config.json": {
+              "status": "match",
+              "expected_sha256": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+              "remote_sha256": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+              "source": "downloaded_small_file_sha256"
+            },
+            "merges.txt": {
+              "status": "match",
+              "expected_sha256": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+              "remote_sha256": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+              "source": "downloaded_small_file_sha256"
+            },
+            "model.safetensors.index.json": {
+              "status": "match",
+              "expected_sha256": "026b9d9fe03f19fd065f2a2f56a332c67640878106c0ca6be2f60c655ed5a8c1",
+              "remote_sha256": "026b9d9fe03f19fd065f2a2f56a332c67640878106c0ca6be2f60c655ed5a8c1",
+              "source": "downloaded_small_file_sha256"
+            },
+            "tokenizer.json": {
+              "status": "match",
+              "expected_sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927",
+              "remote_sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927",
+              "source": "published_lfs_sha256"
+            },
+            "tokenizer_config.json": {
+              "status": "mismatch",
+              "expected_sha256": "3891e840d7dc5fca0af33d3a25083a735e36fe06214e3f707024820cb6b9f89c",
+              "remote_sha256": "5450c45dcdda8386a23b5d149873530d35e55005c74ec6bb6d2bf3cf58931812",
+              "source": "downloaded_small_file_sha256"
+            },
+            "vocab.json": {
+              "status": "match",
+              "expected_sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003",
+              "remote_sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003",
+              "source": "downloaded_small_file_sha256"
+            }
+          }
+        },
+        {
+          "revision": "deb66d12e2a4bc4a717292dc28fed6f47247ccf2",
+          "all_match": false,
+          "files": {
+            "model.safetensors-00001-of-00004.safetensors": {
+              "status": "missing"
+            },
+            "model.safetensors-00002-of-00004.safetensors": {
+              "status": "missing"
+            },
+            "model.safetensors-00003-of-00004.safetensors": {
+              "status": "missing"
+            },
+            "model.safetensors-00004-of-00004.safetensors": {
+              "status": "missing"
+            },
+            "config.json": {
+              "status": "missing"
+            },
+            "merges.txt": {
+              "status": "missing"
+            },
+            "model.safetensors.index.json": {
+              "status": "missing"
+            },
+            "tokenizer.json": {
+              "status": "missing"
+            },
+            "tokenizer_config.json": {
+              "status": "missing"
+            },
+            "vocab.json": {
+              "status": "missing"
+            }
+          }
+        }
+      ],
+      "errors": []
+    },
+    "sae": {
+      "repository": "Qwen/SAE-Res-Qwen3.5-9B-Base-W64K-L0_50",
+      "matching_revisions": [
+        "7bb2370d360e566b2d8acb8b3d15a0b2b88f52a8"
+      ],
+      "candidates": [
+        {
+          "revision": "7bb2370d360e566b2d8acb8b3d15a0b2b88f52a8",
+          "all_match": true,
+          "files": {
+            "layer23.sae.pt": {
+              "status": "match",
+              "expected_sha256": "e76df701b50e897b64d022be1223948b62baf7893ecdccc71e298303c4e8c2b4",
+              "remote_sha256": "e76df701b50e897b64d022be1223948b62baf7893ecdccc71e298303c4e8c2b4",
+              "source": "published_lfs_sha256"
+            },
+            "config.json": {
+              "status": "match",
+              "expected_sha256": "df3e69935ee4b9b0c496e27ff9f27571b1bbcb7657575d58c217f2915d786bf3",
+              "remote_sha256": "df3e69935ee4b9b0c496e27ff9f27571b1bbcb7657575d58c217f2915d786bf3",
+              "source": "downloaded_small_file_sha256"
+            }
+          }
+        },
+        {
+          "revision": "30d21c4699ac189b7b36fc8c671aba22a207df1e",
+          "all_match": false,
+          "files": {
+            "layer23.sae.pt": {
+              "status": "match",
+              "expected_sha256": "e76df701b50e897b64d022be1223948b62baf7893ecdccc71e298303c4e8c2b4",
+              "remote_sha256": "e76df701b50e897b64d022be1223948b62baf7893ecdccc71e298303c4e8c2b4",
+              "source": "published_lfs_sha256"
+            },
+            "config.json": {
+              "status": "missing"
+            }
+          }
+        },
+        {
+          "revision": "8ac456b081a3e1dd8f5b7c9a314f56f7f939d5a3",
+          "all_match": false,
+          "files": {
+            "layer23.sae.pt": {
+              "status": "match",
+              "expected_sha256": "e76df701b50e897b64d022be1223948b62baf7893ecdccc71e298303c4e8c2b4",
+              "remote_sha256": "e76df701b50e897b64d022be1223948b62baf7893ecdccc71e298303c4e8c2b4",
+              "source": "published_lfs_sha256"
+            },
+            "config.json": {
+              "status": "missing"
+            }
+          }
+        },
+        {
+          "revision": "7d92fd70dd955a032eb4adb98974c08791e9d44e",
+          "all_match": false,
+          "files": {
+            "layer23.sae.pt": {
+              "status": "match",
+              "expected_sha256": "e76df701b50e897b64d022be1223948b62baf7893ecdccc71e298303c4e8c2b4",
+              "remote_sha256": "e76df701b50e897b64d022be1223948b62baf7893ecdccc71e298303c4e8c2b4",
+              "source": "published_lfs_sha256"
+            },
+            "config.json": {
+              "status": "missing"
+            }
+          }
+        },
+        {
+          "revision": "ec66211bc655df617747cf766501986140c77bf9",
+          "all_match": false,
+          "files": {
+            "layer23.sae.pt": {
+              "status": "missing"
+            },
+            "config.json": {
+              "status": "missing"
+            }
+          }
+        }
+      ],
+      "errors": []
+    }
+  }
+}

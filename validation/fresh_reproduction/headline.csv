@@ -1,0 +1,7 @@
+quantity,value,scope
+nested_primary,38,of 64 planned
+prospective_positive,6,of 64 planned
+gram_topology_only_zero,66,of 118 complete panels
+guided_sae_correct_probability_wins,60,of 60 matched pairs
+guided_probability_lower_median_percentage_points,0.024154050281560695,K=2 reference gain
+optimization_width_reduction_percent,4.134700867166464,fixed 32-state subsets

@@ -1,0 +1,64 @@
+{
+  "llama": {
+    "model": {
+      "repository": "meta-llama/Llama-3.1-8B",
+      "revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+      "files_sha256": {
+        "model-00001-of-00004.safetensors": "f8b9704ab09cdeb097aa4a0a24bca96f906eec36bad63ab495bc21475058601b",
+        "model-00002-of-00004.safetensors": "c28b25e7541751056ee126627e007f8d4288319733285e9f7b17b9ff6eb313f0",
+        "model-00003-of-00004.safetensors": "d8e9504dd4e4a146d484c52a97584ec14dac92237c46b064934af67a85e7d383",
+        "model-00004-of-00004.safetensors": "e4486f35c040f683f7d790354f66c169c109eb9fa0954a4a35d7c458a108405d",
+        "config.json": "54acfad3cffe057640904ca8a1e83525e6551c70c7a04c641f5a9eda0bbf64bd",
+        "generation_config.json": "e645194d2dd27c86ed34a5a23f306c1a0fd79a42123c26551b7251c700a3379d",
+        "mnsd_download.json": "4f531d90dd217e3bc8fe1892279a343ab01650b674a86d8289407bbd16eb4377",
+        "model.safetensors.index.json": "146776fce3f6db1103aa6f249e65ee5544c5923ce6f971b092eee79aa6e5d37b",
+        "special_tokens_map.json": "462d91939dbc37178aa5a3eae7068d1990ccc92e09f288cc71f42cdf139d69cc",
+        "tokenizer.json": "76e48799b099d43365bd24ccd8ecc5aedac831718da780552f03b0a6eb4412aa",
+        "tokenizer_config.json": "8004530facf809ac432114de2a4dcc65fcb632da5ec16d666091aeb6a2ee444a"
+      },
+      "revision_evidence": "Frozen download receipt hash matches; cache metadata corroborates 3 of 4 weight shard fingerprints."
+    },
+    "sae": {
+      "repository": "EleutherAI/sae-llama-3.1-8b-64x",
+      "revision": "cca69a815bf3e8ce60f3ed19d197cd6e4e3662cc",
+      "revision_evidence": "Frozen loader and matching cache commit/weight SHA-256; freshly hashed config matches.",
+      "weight_path": "layers.23/sae.safetensors",
+      "weight_sha256": "18019eac071bb434036788844ecfe8ceab2cca47bf432a76cc8191de43dfd879",
+      "config_path": "layers.23/cfg.json",
+      "config_sha256": "6bde5b3104d2b027d1f80216274b7ff265a55b8a2b005a065f0fc71fbf681a80"
+    }
+  },
+  "qwen": {
+    "model": {
+      "repository": "Qwen/Qwen3.5-9B-Base",
+      "revision": "68c46c4b3498877f3ef123c856ecfde50c39f404",
+      "files_sha256": {
+        "model.safetensors-00001-of-00004.safetensors": "862bf7bba8a50145d19d0ae463931fae515284024736592a73a336bc4dfa54ee",
+        "model.safetensors-00002-of-00004.safetensors": "bace8e115e11ca93c22f0352a60d2fb0c76ac6d7d1c2993c143b7ad2b6c8868c",
+        "model.safetensors-00003-of-00004.safetensors": "63a021ac0011cbfc66166e77103327a8b45dee95832e36551f6b4c3337448959",
+        "model.safetensors-00004-of-00004.safetensors": "1a643bbed669266917b5058b5d3f660c03233599249ff7d8fd083decfe662ae0",
+        "config.json": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+        "merges.txt": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+        "model.safetensors.index.json": "026b9d9fe03f19fd065f2a2f56a332c67640878106c0ca6be2f60c655ed5a8c1",
+        "tokenizer.json": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927",
+        "tokenizer_config.json": "3891e840d7dc5fca0af33d3a25083a735e36fe06214e3f707024820cb6b9f89c",
+        "vocab.json": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003"
+      },
+      "revision_evidence": "byte-matched reproduction snapshot; historical download revision unknown",
+      "other_matching_revisions": [
+        "2d021f1887f1fe402bf2c53ed69d7f0fc4709ec9",
+        "93767f57c8d17cab16076044ec7d16c4f730b713"
+      ]
+    },
+    "sae": {
+      "repository": "Qwen/SAE-Res-Qwen3.5-9B-Base-W64K-L0_50",
+      "revision": "7bb2370d360e566b2d8acb8b3d15a0b2b88f52a8",
+      "revision_evidence": "byte-matched reproduction snapshot; historical download revision unknown",
+      "weight_path": "layer23.sae.pt",
+      "weight_sha256": "e76df701b50e897b64d022be1223948b62baf7893ecdccc71e298303c4e8c2b4",
+      "config_path": "config.json",
+      "config_sha256": "df3e69935ee4b9b0c496e27ff9f27571b1bbcb7657575d58c217f2915d786bf3",
+      "other_matching_revisions": []
+    }
+  }
+}

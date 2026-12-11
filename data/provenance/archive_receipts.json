@@ -1,0 +1,74 @@
+{
+  "v63_batch_67": {
+    "archive": "v63_batch_67.tar",
+    "bytes": 1307064320,
+    "sha256": "66ee9a84174d666e4299c8e3bf3f0701ec59f9ce052e944a57fa78b3a954cb1a",
+    "verified_members": 68
+  },
+  "v64_arithmetic_audit.json": {
+    "archive": "v64_arithmetic_audit.json.tar",
+    "bytes": 102400,
+    "sha256": "cd5983bccb6438bc28c0a89ff138261f2014092adcf68ccdbeb998a22933c0e5",
+    "verified_members": 1
+  },
+  "v65_physical_67": {
+    "archive": "v65_physical_67.tar",
+    "bytes": 10240,
+    "sha256": "4e3fbe1fec53f1a7d7733acab9b62b75c7fbb54f3ed459a317bd191a2cbccc4b",
+    "verified_members": 1
+  },
+  "v65_logits_67": {
+    "archive": "v65_logits_67.tar",
+    "bytes": 2527518720,
+    "sha256": "d61493a47d145b19ab7ff787227fc9045c42b2342ec367b1fce9004f5097fb32",
+    "verified_members": 59
+  },
+  "v66_metric_67": {
+    "archive": "v66_metric_67.tar",
+    "bytes": 23152640,
+    "sha256": "2d313bce31e05508b57833106bf8db92ed45714e1cf85fe7cf1b1fe71a0c7cbd",
+    "verified_members": 66
+  },
+  "v67_controls_67": {
+    "archive": "v67_controls_67.tar",
+    "bytes": 563937280,
+    "sha256": "55535c9eb601655640f29bf2862b6abccd10b859d67ede9ab5140954f912a2b7",
+    "verified_members": 71
+  },
+  "v68_dose_67": {
+    "archive": "v68_dose_67.tar",
+    "bytes": 1263237120,
+    "sha256": "3364b15336b711e545baf129c80a2a6e6a686c325c9b67ed821eb9b0b34d30df",
+    "verified_members": 224
+  },
+  "v69_boundary_67": {
+    "archive": "v69_boundary_67.tar",
+    "bytes": 1143490560,
+    "sha256": "7ad789f8c2e11ccc35bcd69c364ea3ef35bb474ac7e4322027ee5aed17ecb90a",
+    "verified_members": 133
+  },
+  "v70_prospective_67": {
+    "archive": "v70_prospective_67.tar",
+    "bytes": 2974033920,
+    "sha256": "0aadb88642670eae06ab5a46a39a801c6c9b22aff4f8cc97bcdbf9766aed94db",
+    "verified_members": 312
+  },
+  "v70_gram_audit_67": {
+    "archive": "v70_gram_audit_67.tar",
+    "bytes": 460800,
+    "sha256": "30e80fec819a86d2c38da4713cfcfdfc54930a3107a4f9d6cbd76cfe4941e424",
+    "verified_members": 120
+  },
+  "v71_repbenchmark_67": {
+    "archive": "v71_repbenchmark_67.tar",
+    "bytes": 938280960,
+    "sha256": "e5d89e7656a3f35bf4e6aeed94a6be887b4c2ee5b0f1dbea0755ed14c55e6ac3",
+    "verified_members": 312
+  },
+  "v72_behavior_67": {
+    "archive": "v72_behavior_67.tar",
+    "bytes": 11964200960,
+    "sha256": "983133b671b5b85ae4458c244de90cc1bda2fc4044972b22b9d8ccf9726d6358",
+    "verified_members": 682
+  }
+}

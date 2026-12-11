@@ -1,0 +1,224 @@
+{
+  "scope": "local metadata; cache revision is a candidate until linked to frozen file hashes; no network calls",
+  "hash_all_files": false,
+  "checkpoints": {
+    "llama": {
+      "model": {
+        "folder": "models/llama31-8b",
+        "present": true,
+        "receipts": {
+          "mnsd_download.json": {
+            "sha256": "4f531d90dd217e3bc8fe1892279a343ab01650b674a86d8289407bbd16eb4377",
+            "metadata": {
+              "repo": "meta-llama/Llama-3.1-8B",
+              "revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b"
+            },
+            "matches_frozen_hash": true
+          }
+        },
+        "files": {
+          "model-00001-of-00004.safetensors": {
+            "expected_sha256": "f8b9704ab09cdeb097aa4a0a24bca96f906eec36bad63ab495bc21475058601b",
+            "present": true,
+            "bytes": 4976698672,
+            "hf_cache_commit": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+            "hf_cache_etag": "f8b9704ab09cdeb097aa4a0a24bca96f906eec36bad63ab495bc21475058601b"
+          },
+          "model-00002-of-00004.safetensors": {
+            "expected_sha256": "c28b25e7541751056ee126627e007f8d4288319733285e9f7b17b9ff6eb313f0",
+            "present": true,
+            "bytes": 4999802720,
+            "hf_cache_commit": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+            "hf_cache_etag": "c28b25e7541751056ee126627e007f8d4288319733285e9f7b17b9ff6eb313f0"
+          },
+          "model-00003-of-00004.safetensors": {
+            "expected_sha256": "d8e9504dd4e4a146d484c52a97584ec14dac92237c46b064934af67a85e7d383",
+            "present": true,
+            "bytes": 4915916176
+          },
+          "model-00004-of-00004.safetensors": {
+            "expected_sha256": "e4486f35c040f683f7d790354f66c169c109eb9fa0954a4a35d7c458a108405d",
+            "present": true,
+            "bytes": 1168138808,
+            "hf_cache_commit": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+            "hf_cache_etag": "e4486f35c040f683f7d790354f66c169c109eb9fa0954a4a35d7c458a108405d"
+          },
+          "config.json": {
+            "expected_sha256": "54acfad3cffe057640904ca8a1e83525e6551c70c7a04c641f5a9eda0bbf64bd",
+            "present": true,
+            "bytes": 826,
+            "actual_sha256": "54acfad3cffe057640904ca8a1e83525e6551c70c7a04c641f5a9eda0bbf64bd",
+            "matches_frozen_hash": true,
+            "hf_cache_commit": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+            "hf_cache_etag": "cccf055d6f8f210387a248c91dc40e0c7a4bafab"
+          },
+          "generation_config.json": {
+            "expected_sha256": "e645194d2dd27c86ed34a5a23f306c1a0fd79a42123c26551b7251c700a3379d",
+            "present": true,
+            "bytes": 185,
+            "actual_sha256": "e645194d2dd27c86ed34a5a23f306c1a0fd79a42123c26551b7251c700a3379d",
+            "matches_frozen_hash": true,
+            "hf_cache_commit": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+            "hf_cache_etag": "fc9506438b7b55383dc04c0816561442324846c3"
+          },
+          "mnsd_download.json": {
+            "expected_sha256": "4f531d90dd217e3bc8fe1892279a343ab01650b674a86d8289407bbd16eb4377",
+            "present": true,
+            "bytes": 97,
+            "actual_sha256": "4f531d90dd217e3bc8fe1892279a343ab01650b674a86d8289407bbd16eb4377",
+            "matches_frozen_hash": true
+          },
+          "model.safetensors.index.json": {
+            "expected_sha256": "146776fce3f6db1103aa6f249e65ee5544c5923ce6f971b092eee79aa6e5d37b",
+            "present": true,
+            "bytes": 23950,
+            "actual_sha256": "146776fce3f6db1103aa6f249e65ee5544c5923ce6f971b092eee79aa6e5d37b",
+            "matches_frozen_hash": true,
+            "hf_cache_commit": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+            "hf_cache_etag": "0fd8120f1c6acddc268ebc2583058efaf699a771"
+          },
+          "special_tokens_map.json": {
+            "expected_sha256": "462d91939dbc37178aa5a3eae7068d1990ccc92e09f288cc71f42cdf139d69cc",
+            "present": true,
+            "bytes": 73,
+            "actual_sha256": "462d91939dbc37178aa5a3eae7068d1990ccc92e09f288cc71f42cdf139d69cc",
+            "matches_frozen_hash": true,
+            "hf_cache_commit": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+            "hf_cache_etag": "d8cd5076496dbe4be2320312abc10adc43097b81"
+          },
+          "tokenizer.json": {
+            "expected_sha256": "76e48799b099d43365bd24ccd8ecc5aedac831718da780552f03b0a6eb4412aa",
+            "present": true,
+            "bytes": 9085658,
+            "actual_sha256": "76e48799b099d43365bd24ccd8ecc5aedac831718da780552f03b0a6eb4412aa",
+            "matches_frozen_hash": true,
+            "hf_cache_commit": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+            "hf_cache_etag": "f916e71031fa08f3c6ef1680a590c15b52d3cdd9"
+          },
+          "tokenizer_config.json": {
+            "expected_sha256": "8004530facf809ac432114de2a4dcc65fcb632da5ec16d666091aeb6a2ee444a",
+            "present": true,
+            "bytes": 50500,
+            "actual_sha256": "8004530facf809ac432114de2a4dcc65fcb632da5ec16d666091aeb6a2ee444a",
+            "matches_frozen_hash": true,
+            "hf_cache_commit": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+            "hf_cache_etag": "cb9ec25536e44d86778b10509d3e5bdca459a5cf"
+          }
+        }
+      },
+      "sae": {
+        "folder": "models/llama-sae64x",
+        "present": true,
+        "receipts": {},
+        "files": {
+          "layers.23/sae.safetensors": {
+            "expected_sha256": "18019eac071bb434036788844ecfe8ceab2cca47bf432a76cc8191de43dfd879",
+            "present": true,
+            "bytes": 8590999896,
+            "hf_cache_commit": "cca69a815bf3e8ce60f3ed19d197cd6e4e3662cc",
+            "hf_cache_etag": "18019eac071bb434036788844ecfe8ceab2cca47bf432a76cc8191de43dfd879"
+          },
+          "layers.23/cfg.json": {
+            "expected_sha256": "6bde5b3104d2b027d1f80216274b7ff265a55b8a2b005a065f0fc71fbf681a80",
+            "present": true,
+            "bytes": 112,
+            "actual_sha256": "6bde5b3104d2b027d1f80216274b7ff265a55b8a2b005a065f0fc71fbf681a80",
+            "matches_frozen_hash": true,
+            "hf_cache_commit": "cca69a815bf3e8ce60f3ed19d197cd6e4e3662cc",
+            "hf_cache_etag": "e1138e493edcc34d3107293c65dd42a4ee5ec2e9"
+          }
+        }
+      }
+    },
+    "qwen": {
+      "model": {
+        "folder": "models/qwen35-9b-base-ms",
+        "present": true,
+        "receipts": {},
+        "files": {
+          "model.safetensors-00001-of-00004.safetensors": {
+            "expected_sha256": "862bf7bba8a50145d19d0ae463931fae515284024736592a73a336bc4dfa54ee",
+            "present": true,
+            "bytes": 5276436216
+          },
+          "model.safetensors-00002-of-00004.safetensors": {
+            "expected_sha256": "bace8e115e11ca93c22f0352a60d2fb0c76ac6d7d1c2993c143b7ad2b6c8868c",
+            "present": true,
+            "bytes": 5335161576
+          },
+          "model.safetensors-00003-of-00004.safetensors": {
+            "expected_sha256": "63a021ac0011cbfc66166e77103327a8b45dee95832e36551f6b4c3337448959",
+            "present": true,
+            "bytes": 5368717376
+          },
+          "model.safetensors-00004-of-00004.safetensors": {
+            "expected_sha256": "1a643bbed669266917b5058b5d3f660c03233599249ff7d8fd083decfe662ae0",
+            "present": true,
+            "bytes": 3325995704
+          },
+          "config.json": {
+            "expected_sha256": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+            "present": true,
+            "bytes": 3126,
+            "actual_sha256": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+            "matches_frozen_hash": true
+          },
+          "merges.txt": {
+            "expected_sha256": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+            "present": true,
+            "bytes": 3353259,
+            "actual_sha256": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+            "matches_frozen_hash": true
+          },
+          "model.safetensors.index.json": {
+            "expected_sha256": "026b9d9fe03f19fd065f2a2f56a332c67640878106c0ca6be2f60c655ed5a8c1",
+            "present": true,
+            "bytes": 79657,
+            "actual_sha256": "026b9d9fe03f19fd065f2a2f56a332c67640878106c0ca6be2f60c655ed5a8c1",
+            "matches_frozen_hash": true
+          },
+          "tokenizer.json": {
+            "expected_sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927",
+            "present": true,
+            "bytes": 12807196,
+            "actual_sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927",
+            "matches_frozen_hash": true
+          },
+          "tokenizer_config.json": {
+            "expected_sha256": "3891e840d7dc5fca0af33d3a25083a735e36fe06214e3f707024820cb6b9f89c",
+            "present": true,
+            "bytes": 16713,
+            "actual_sha256": "3891e840d7dc5fca0af33d3a25083a735e36fe06214e3f707024820cb6b9f89c",
+            "matches_frozen_hash": true
+          },
+          "vocab.json": {
+            "expected_sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003",
+            "present": true,
+            "bytes": 6722759,
+            "actual_sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003",
+            "matches_frozen_hash": true
+          }
+        }
+      },
+      "sae": {
+        "folder": "models/qwen-scope-ms",
+        "present": true,
+        "receipts": {},
+        "files": {
+          "layer23.sae.pt": {
+            "expected_sha256": "e76df701b50e897b64d022be1223948b62baf7893ecdccc71e298303c4e8c2b4",
+            "present": true,
+            "bytes": 2147764603
+          },
+          "config.json": {
+            "expected_sha256": "df3e69935ee4b9b0c496e27ff9f27571b1bbcb7657575d58c217f2915d786bf3",
+            "present": true,
+            "bytes": 513,
+            "actual_sha256": "df3e69935ee4b9b0c496e27ff9f27571b1bbcb7657575d58c217f2915d786bf3",
+            "matches_frozen_hash": true
+          }
+        }
+      }
+    }
+  }
+}

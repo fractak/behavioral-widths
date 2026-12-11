@@ -1,0 +1,47 @@
+{
+  "scope": "exported report and selected arithmetic receipts; no raw inference",
+  "frozen_sources": 48,
+  "manifest_counts": {
+    "63": 36,
+    "70": 43
+  },
+  "group_tables_match": true,
+  "pilot_only_roundoff": [
+    {
+      "path": "/optimization/widths/0",
+      "reference": 0.027192426907832645,
+      "fresh": 0.027192426907832648
+    },
+    {
+      "path": "/optimization/reduction_percent",
+      "reference": 4.134700867166452,
+      "fresh": 4.134700867166464
+    }
+  ],
+  "selected_exclusion_checks": 28,
+  "upper_checks": 14,
+  "arithmetic_differences": [
+    {
+      "context": "006",
+      "arm": "recentered",
+      "field": "q_int",
+      "reference": 387899642931,
+      "fresh": 387899642932
+    },
+    {
+      "context": "006",
+      "arm": "recentered",
+      "field": "raw_lower",
+      "reference": 0.0009103183995881404,
+      "fresh": 0.0009103183995904873
+    }
+  ],
+  "positive_contexts": [
+    "llama/000",
+    "llama/001",
+    "llama/005",
+    "llama/006",
+    "llama/013",
+    "llama/015"
+  ]
+}

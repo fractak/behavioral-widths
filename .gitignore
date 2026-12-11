@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+results/
+models/
+runs/
+*.tar.gz
+*.safetensors
+*.pt
+*.copying/
