@@ -96,3 +96,26 @@ sha256sum -c SHA256SUMS
 ```
 
 The first check reconciles the bundled fresh report and group tables with the immutable reference summaries, verifies the fixed selected-context audit outcomes, and reports any explicitly bounded last-digit pilot difference. It does not rehash the full fresh raw workspace. The second checks all 16 antipodal facet orbits of the rational positive-leakage example. See [RELEASE.md](RELEASE.md) for the evidence manifest, validation boundaries, and archival instructions. Original raw sample archives are distributed separately from code; the full raw archives and model weights are not bundled. No manuscript is included. No code/data license or public archive URL has been assigned without author approval.
+
+## Same-mesh comparator audit
+
+The retrospective comparator audit evaluates the weighted simplicial
+certificate against a diameter-based obstruction on all 118 completed
+prospective intervention panels.
+
+| Tolerance | Weighted only | Diameter only | Both | Neither |
+|---|---:|---:|---:|---:|
+| 0 | 66 | 0 | 0 | 52 |
+| 0.0001 | 56 | 0 | 0 | 62 |
+| 0.001 | 6 | 0 | 0 | 112 |
+
+Every weighted exclusion has a matching five-coordinate upper certificate.
+All six primary positive cases retain exact minimum dimension five
+throughout the common certified interval 1.0038 <= L/L0 <= 2.0057
+at fixed K = 500 L0.
+
+The comparison uses recorded measurements and requires no additional
+model inference. Neither certificate universally dominates the other.
+
+- Audit implementation: `verification/audit_simplex_comparators.py`
+- Recorded results: `validation/comparators/simplex_comparison.json`

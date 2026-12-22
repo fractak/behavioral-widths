@@ -74,3 +74,25 @@ These same-code replays can rewrite derived summaries in the copied workspace an
 - All 14 stages of the fresh CUDA chain completed on the original GPU node in a separate workspace; the author reported that the complete stage receipt verification passed. The fresh export contains the workspace report, group tables, exact aggregate comparison and independent selected-case replay. All group tables and principal outcomes agree with the reference; a local reaggregation of the ancillary optimization pilot can differ in final floating-point digits. A separate clean-node execution and transfer of the complete fresh raw workspace are still outstanding.
 - Reusable higher-dimensional API extraction is not complete; the relevant kernels remain available through the reproduction workflow. The principal group tables and selected audit outcomes have been reconciled; all raw fresh measurements have not been transferred. The package intentionally retains the actual reported numerical kernels rather than inventing a new implementation or relabeling fixture execution as inference.
 - Establish public content-addressed archive locations, code license, model redistribution terms, metadata/privacy review and author-approved publication details. See RELEASE.md for the remaining author-controlled publication decisions.
+
+## Same-mesh comparator and gain sensitivity
+
+After completing the prospective intervention stage, run:
+
+    export OPENBLAS_NUM_THREADS=1
+    export OMP_NUM_THREADS=2
+
+    python verification/audit_simplex_comparators.py --self-test
+
+    python verification/audit_simplex_comparators.py --root runs/paper/runs/v70_prospective_67 --output results/paper/simplex_comparison.json
+
+The full audit covers 128 planned arm slots and 118 completed panels.
+It requires the completed prospective raw workspace.
+
+Recorded results are available in:
+
+    validation/comparators/simplex_comparison.json
+
+Gain intervals are conservative inner intervals derived from saved
+witnesses. The audit is retrospective and conditional on recorded
+measurements, numerical envelopes and arithmetic assumptions.
